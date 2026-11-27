@@ -1,0 +1,4 @@
+platform,step,description,minutes,managed_by_me,notes
+vps,1,ORNEK: SSH ile baglan ve Node surumunu kontrol et,,yes,bu ornek satirlari kendi adimlarinla degistir
+hosting,1,ORNEK: hPanel'de Node.js uygulamasi olustur,,no,
+vercel,1,ORNEK: GitHub reposunu Vercel'e bagla,,no,

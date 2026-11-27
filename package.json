@@ -1,0 +1,19 @@
+{
+  "name": "sen421-service-models",
+  "version": "1.0.0",
+  "description": "SEN421 project: same Node.js app on a VPS (IaaS), Hostinger Node.js hosting (PaaS-like) and Vercel (FaaS)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "measure": "node bench/measure.mjs",
+    "coldstart": "node bench/coldstart.mjs",
+    "crashtest": "node bench/crashtest.mjs"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "autocannon": "^8.0.0"
+  }
+}
